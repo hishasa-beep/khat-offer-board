@@ -1,0 +1,26 @@
+name: Update prices
+on:
+  schedule:
+    - cron: '23 * * * *' # every hour, away from GitHub's busy start of the hour
+  workflow_dispatch: # adds a "Run workflow" button on the Actions page
+permissions:
+  contents: write
+concurrency: update-prices
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_prices.py
+        env:
+          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
+      - name: Save the new prices
+        run: |
+          git add prices.json
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Update prices"
+          git pull --rebase
+          git push
