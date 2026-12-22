@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-22T17:35:00Z",
+ "updatedAt": "2026-12-22T18:36:19Z",
  "rates": {
-  "usdt": 1460.32,
-  "myr": 6092.3
+  "usdt": 1468.62,
+  "myr": 6126.94
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.284,
+   "topOffer": 0.286,
    "listed": 23,
    "tied": 9,
    "items": [
@@ -82,16 +82,16 @@
    "tied": 16,
    "items": [
     {
-     "name": "The great success",
-     "id": "9357",
-     "weth": 0.08,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
-    },
-    {
      "name": "The All-Seeing",
      "id": "5238",
-     "weth": 0.088,
+     "weth": 0.09799,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
+    },
+    {
+     "name": "The great success",
+     "id": "9357",
+     "weth": 0.09799,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
     },
     {
      "name": "The Most Merciful",
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.0691,
+   "topOffer": 0.07,
    "listed": 412,
    "tied": 3,
    "items": [
