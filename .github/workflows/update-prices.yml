@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/update_prices.py
         env:
           OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
