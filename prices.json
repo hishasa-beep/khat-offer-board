@@ -1,34 +1,34 @@
 {
- "updatedAt": "2026-12-22T15:45:25Z",
+ "updatedAt": "2026-12-22T16:36:11Z",
  "rates": {
-  "usdt": 1475.03,
-  "myr": 6154.41
+  "usdt": 1472.56,
+  "myr": 6143.61
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.282,
+   "topOffer": 0.284,
    "listed": 23,
    "tied": 9,
    "items": [
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3314,
+     "weth": 0.3311,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
+    },
+    {
+     "name": "The Light",
+     "id": "4017",
+     "weth": 0.3312,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "Fountain in heaven",
      "id": "1129",
      "weth": 0.3315,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
-    },
-    {
-     "name": "The Light",
-     "id": "4017",
-     "weth": 0.3318,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "Ilyas",
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.0641,
+   "topOffer": 0.0691,
    "listed": 412,
    "tied": 3,
    "items": [
