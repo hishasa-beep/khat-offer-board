@@ -1,7 +1,7 @@
 name: Update prices
 on:
   schedule:
-    - cron: '23 * * * *' # every hour, away from GitHub's busy start of the hour
+    - cron: '0 * * * *' # every hour, on the hour; GitHub may start it late
   workflow_dispatch: # adds a "Run workflow" button on the Actions page
 permissions:
   contents: write
