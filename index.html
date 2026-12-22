@@ -29,6 +29,8 @@ th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal}
 td a{display:flex;flex-wrap:wrap;column-gap:6px;align-content:center;min-height:48px;color:inherit;font-weight:600;text-underline-offset:3px}
 td a i{font-style:normal;font-weight:400;color:var(--soft)}
 tbody tr:first-child td{font-weight:700;color:var(--hot)}
+#mark{position:fixed;left:0;bottom:0;margin:0;padding:4px 12px 5px max(4vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);color:var(--soft);font-size:13px;pointer-events:none}
+footer{padding-bottom:28px}
 a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 @media(max-width:820px){section .in{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){table{font-size:14px}td,th{padding-left:9px}}
@@ -37,6 +39,7 @@ a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 <div class="in"><h1>CK Neo Khat Offer Board</h1><p id="when" role="status">Loading prices…</p><p class="rates" id="rates"></p></div></header>
 <main id="main"></main>
 <footer><div class="in note">Asking prices and offers come from OpenSea (Polygon), and exchange rates from CoinGecko. Marketplace and network fees are not included. Prices are updated about every 30 minutes and can change after the time shown, so check the NFT's page before you buy.</div></footer>
+<p id="mark">Developed by Hisham Saidak. Since 2026</p>
 <script>
 {
 const $=i=>document.getElementById(i);
