@@ -1,22 +1,34 @@
 {
- "updatedAt": "2026-12-23T08:47:21Z",
+ "updatedAt": "2026-12-23T09:41:46Z",
  "rates": {
-  "usdt": 1519.94,
-  "myr": 6335.14
+  "usdt": 1519.43,
+  "myr": 6324.62
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.271,
-   "listed": 23,
-   "tied": 9,
+   "topOffer": 0.27,
+   "listed": 25,
+   "tied": 0,
    "items": [
     {
      "name": "The Criterion",
      "id": "1168",
      "weth": 0.3306,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
+    },
+    {
+     "name": "The Creator",
+     "id": "1124",
+     "weth": 0.3306,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
+    },
+    {
+     "name": "The Provider",
+     "id": "1208",
+     "weth": 0.3306,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
     },
     {
      "name": "Fountain in heaven",
@@ -59,25 +71,13 @@
      "id": "40",
      "weth": 0.999,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/40"
-    },
-    {
-     "name": "Adam",
-     "id": "50",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/50"
-    },
-    {
-     "name": "I seek the forgiveness of Allah",
-     "id": "8378",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8378"
     }
    ]
   },
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0552,
+   "topOffer": 0.07,
    "listed": 248,
    "tied": 14,
    "items": [
