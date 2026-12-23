@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-23T06:47:00Z",
+ "updatedAt": "2026-12-23T07:56:16Z",
  "rates": {
-  "usdt": 1521.32,
-  "myr": 6347.23
+  "usdt": 1527.33,
+  "myr": 6366.09
  },
  "collections": [
   {
@@ -15,13 +15,13 @@
     {
      "name": "Fountain in heaven",
      "id": "1129",
-     "weth": 0.3309,
+     "weth": 0.3307,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
      "name": "The Light",
      "id": "4017",
-     "weth": 0.331,
+     "weth": 0.3308,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
