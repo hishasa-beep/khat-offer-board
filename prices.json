@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-23T10:40:02Z",
+ "updatedAt": "2026-12-23T11:33:43Z",
  "rates": {
-  "usdt": 1518.1,
-  "myr": 6324.99
+  "usdt": 1515.43,
+  "myr": 6313.76
  },
  "collections": [
   {
@@ -15,26 +15,26 @@
     {
      "name": "The Light",
      "id": "4017",
-     "weth": 0.33,
+     "weth": 0.328,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
-    },
-    {
-     "name": "The Criterion",
-     "id": "1168",
-     "weth": 0.3304,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
-    },
-    {
-     "name": "The Creator",
-     "id": "1124",
-     "weth": 0.3304,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3304,
+     "weth": 0.3299,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
+    },
+    {
+     "name": "The Creator",
+     "id": "1124",
+     "weth": 0.3299,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
+    },
+    {
+     "name": "The Criterion",
+     "id": "1168",
+     "weth": 0.3299,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Provider",
