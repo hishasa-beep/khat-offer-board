@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-23T05:40:50Z",
+ "updatedAt": "2026-12-23T06:47:00Z",
  "rates": {
-  "usdt": 1521.38,
-  "myr": 6348.74
+  "usdt": 1521.32,
+  "myr": 6347.23
  },
  "collections": [
   {
@@ -13,16 +13,16 @@
    "tied": 9,
    "items": [
     {
+     "name": "Fountain in heaven",
+     "id": "1129",
+     "weth": 0.3309,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
+    },
+    {
      "name": "The Light",
      "id": "4017",
      "weth": 0.331,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
-    },
-    {
-     "name": "Fountain in heaven",
-     "id": "1129",
-     "weth": 0.3315,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
      "name": "Ilyas",
@@ -78,8 +78,8 @@
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
    "topOffer": 0.072,
-   "listed": 252,
-   "tied": 15,
+   "listed": 251,
+   "tied": 14,
    "items": [
     {
      "name": "The All-Seeing",
@@ -98,12 +98,6 @@
      "id": "7883",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7883"
-    },
-    {
-     "name": "Allah's pleasure",
-     "id": "7810",
-     "weth": 0.099,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7810"
     },
     {
      "name": "The best of creatures",
@@ -140,6 +134,12 @@
      "id": "11733",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11733"
+    },
+    {
+     "name": "To the parents be good",
+     "id": "3269",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3269"
     }
    ]
   },
