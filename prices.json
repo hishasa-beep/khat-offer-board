@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-23T18:37:41Z",
+ "updatedAt": "2026-12-23T19:39:44Z",
  "rates": {
-  "usdt": 1512.73,
-  "myr": 6302.67
+  "usdt": 1516.93,
+  "myr": 6317.47
  },
  "collections": [
   {
@@ -13,34 +13,34 @@
    "tied": 0,
    "items": [
     {
-     "name": "Fountain in heaven",
-     "id": "1129",
-     "weth": 0.315,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
+     "name": "The Light",
+     "id": "4017",
+     "weth": 0.3146,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3199,
+     "weth": 0.3147,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3199,
+     "weth": 0.3147,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3199,
+     "weth": 0.3147,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
     },
     {
-     "name": "The Light",
-     "id": "4017",
-     "weth": 0.3228,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
+     "name": "Fountain in heaven",
+     "id": "1129",
+     "weth": 0.315,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
      "name": "The Provider",
