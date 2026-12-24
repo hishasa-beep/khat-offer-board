@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-24T23:07:43Z",
+ "updatedAt": "2026-12-24T23:58:37Z",
  "rates": {
-  "usdt": 1559.17,
-  "myr": 6481.1
+  "usdt": 1563.98,
+  "myr": 6501.14
  },
  "collections": [
   {
@@ -15,19 +15,19 @@
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3092,
+     "weth": 0.3091,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3092,
+     "weth": 0.3091,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3092,
+     "weth": 0.3091,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
     },
     {
