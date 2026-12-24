@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-24T09:42:24Z",
+ "updatedAt": "2026-12-24T10:43:58Z",
  "rates": {
-  "usdt": 1570.58,
-  "myr": 6526.33
+  "usdt": 1570.34,
+  "myr": 6526.14
  },
  "collections": [
   {
@@ -15,25 +15,25 @@
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3119,
+     "weth": 0.3109,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3119,
+     "weth": 0.3109,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3119,
+     "weth": 0.3109,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
     },
     {
      "name": "The Light",
      "id": "4017",
-     "weth": 0.312,
+     "weth": 0.311,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
@@ -61,16 +61,16 @@
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
     },
     {
+     "name": "Muhammad",
+     "id": "1272",
+     "weth": 0.748,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1272"
+    },
+    {
      "name": "With the permission of Allah",
      "id": "37",
      "weth": 0.75,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/37"
-    },
-    {
-     "name": "Muhammad",
-     "id": "1272",
-     "weth": 0.898,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1272"
     }
    ]
   },
