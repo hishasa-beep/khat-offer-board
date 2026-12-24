@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-24T15:39:04Z",
+ "updatedAt": "2026-12-24T16:38:10Z",
  "rates": {
-  "usdt": 1589.27,
-  "myr": 6602.81
+  "usdt": 1581.38,
+  "myr": 6571.88
  },
  "collections": [
   {
@@ -13,28 +13,28 @@
    "tied": 0,
    "items": [
     {
-     "name": "The Light",
-     "id": "4017",
-     "weth": 0.3096,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
-    },
-    {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3097,
+     "weth": 0.3095,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3097,
+     "weth": 0.3095,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3097,
+     "weth": 0.3095,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
+    },
+    {
+     "name": "The Light",
+     "id": "4017",
+     "weth": 0.3096,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "\"Be!\" And it is",
@@ -82,6 +82,18 @@
    "tied": 19,
    "items": [
     {
+     "name": "The All-Seeing",
+     "id": "5238",
+     "weth": 0.0979,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
+    },
+    {
+     "name": "The great success",
+     "id": "9357",
+     "weth": 0.0979,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
+    },
+    {
      "name": "The Preserver of Safety",
      "id": "7261",
      "weth": 0.09798,
@@ -104,18 +116,6 @@
      "id": "7283",
      "weth": 0.09798,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
-    },
-    {
-     "name": "The All-Seeing",
-     "id": "5238",
-     "weth": 0.09799,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
-    },
-    {
-     "name": "The great success",
-     "id": "9357",
-     "weth": 0.09799,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
     },
     {
      "name": "Affection and mercy",
