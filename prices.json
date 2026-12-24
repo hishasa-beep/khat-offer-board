@@ -1,45 +1,39 @@
 {
- "updatedAt": "2026-12-24T16:38:10Z",
+ "updatedAt": "2026-12-24T17:32:02Z",
  "rates": {
-  "usdt": 1581.38,
-  "myr": 6571.88
+  "usdt": 1579.95,
+  "myr": 6566.66
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.27,
-   "listed": 27,
+   "topOffer": 0.25,
+   "listed": 26,
    "tied": 0,
    "items": [
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3095,
+     "weth": 0.3094,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3095,
+     "weth": 0.3094,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3095,
+     "weth": 0.3094,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
-    },
-    {
-     "name": "The Light",
-     "id": "4017",
-     "weth": 0.3096,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "\"Be!\" And it is",
      "id": "3961",
-     "weth": 0.3099,
+     "weth": 0.3095,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3961"
     },
     {
@@ -71,6 +65,12 @@
      "id": "1272",
      "weth": 0.748,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1272"
+    },
+    {
+     "name": "With the permission of Allah",
+     "id": "37",
+     "weth": 0.75,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/37"
     }
    ]
   },
