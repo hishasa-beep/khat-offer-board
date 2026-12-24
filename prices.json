@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-24T21:11:38Z",
+ "updatedAt": "2026-12-24T22:03:21Z",
  "rates": {
-  "usdt": 1544.68,
-  "myr": 6420.76
+  "usdt": 1548.86,
+  "myr": 6437.68
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 26,
    "tied": 0,
    "items": [
+    {
+     "name": "Fountain in heaven",
+     "id": "1129",
+     "weth": 0.3093,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
+    },
     {
      "name": "The Criterion",
      "id": "1168",
@@ -35,12 +41,6 @@
      "id": "3961",
      "weth": 0.3095,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3961"
-    },
-    {
-     "name": "Fountain in heaven",
-     "id": "1129",
-     "weth": 0.315,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
      "name": "The Provider",
