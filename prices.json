@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-24T03:41:51Z",
+ "updatedAt": "2026-12-24T04:43:40Z",
  "rates": {
-  "usdt": 1526.24,
-  "myr": 6330.41
+  "usdt": 1531.73,
+  "myr": 6353.46
  },
  "collections": [
   {
@@ -15,25 +15,25 @@
     {
      "name": "The Light",
      "id": "4017",
-     "weth": 0.3128,
+     "weth": 0.312,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4017"
     },
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3129,
+     "weth": 0.3127,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "The Creator",
      "id": "1124",
-     "weth": 0.3129,
+     "weth": 0.3127,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1124"
     },
     {
      "name": "The Provider",
      "id": "1208",
-     "weth": 0.3129,
+     "weth": 0.3127,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1208"
     },
     {
@@ -147,7 +147,7 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.072,
-   "listed": 404,
+   "listed": 403,
    "tied": 3,
    "items": [
     {
