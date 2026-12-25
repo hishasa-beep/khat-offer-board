@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T08:49:34Z",
+ "updatedAt": "2026-12-25T09:39:26Z",
  "rates": {
-  "usdt": 1588.16,
-  "myr": 6601.29
+  "usdt": 1595.86,
+  "myr": 6633.35
  },
  "collections": [
   {
@@ -82,6 +82,18 @@
    "tied": 18,
    "items": [
     {
+     "name": "The All-Seeing",
+     "id": "5238",
+     "weth": 0.0977,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
+    },
+    {
+     "name": "The great success",
+     "id": "9357",
+     "weth": 0.0977,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
+    },
+    {
      "name": "The Most Merciful",
      "id": "7283",
      "weth": 0.0978,
@@ -104,18 +116,6 @@
      "id": "7261",
      "weth": 0.0978,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7261"
-    },
-    {
-     "name": "The All-Seeing",
-     "id": "5238",
-     "weth": 0.0979,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
-    },
-    {
-     "name": "The great success",
-     "id": "9357",
-     "weth": 0.0979,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
     },
     {
      "name": "The Most Merciful",
