@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T12:36:09Z",
+ "updatedAt": "2026-12-25T13:45:28Z",
  "rates": {
-  "usdt": 1611.81,
-  "myr": 6699.59
+  "usdt": 1583.85,
+  "myr": 6583.51
  },
  "collections": [
   {
@@ -15,19 +15,19 @@
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.3087,
+     "weth": 0.3083,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "\"Be!\" And it is",
      "id": "3961",
-     "weth": 0.3088,
+     "weth": 0.3084,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3961"
     },
     {
      "name": "Fountain in heaven",
      "id": "1129",
-     "weth": 0.3093,
+     "weth": 0.3305,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
@@ -82,6 +82,24 @@
    "tied": 18,
    "items": [
     {
+     "name": "The Most Merciful",
+     "id": "7283",
+     "weth": 0.0976,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
+    },
+    {
+     "name": "The Preserver of Safety",
+     "id": "7261",
+     "weth": 0.0976,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7261"
+    },
+    {
+     "name": "The Utterly Just",
+     "id": "7273",
+     "weth": 0.0976,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7273"
+    },
+    {
      "name": "The All-Seeing",
      "id": "5238",
      "weth": 0.0977,
@@ -94,28 +112,10 @@
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
     },
     {
-     "name": "The Most Merciful",
-     "id": "7283",
-     "weth": 0.0978,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
-    },
-    {
      "name": "The Responsive One",
      "id": "7276",
      "weth": 0.0978,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7276"
-    },
-    {
-     "name": "The Utterly Just",
-     "id": "7273",
-     "weth": 0.0978,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7273"
-    },
-    {
-     "name": "The Preserver of Safety",
-     "id": "7261",
-     "weth": 0.0978,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7261"
     },
     {
      "name": "The Most Merciful",
