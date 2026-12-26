@@ -1,22 +1,28 @@
 {
- "updatedAt": "2026-12-25T23:31:37Z",
+ "updatedAt": "2026-12-26T00:38:08Z",
  "rates": {
-  "usdt": 1587.88,
-  "myr": 6599.7
+  "usdt": 1587.69,
+  "myr": 6599.23
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.256,
-   "listed": 23,
-   "tied": 9,
+   "topOffer": 0.254,
+   "listed": 24,
+   "tied": 10,
    "items": [
     {
      "name": "\"Be!\" And it is",
      "id": "3961",
      "weth": 0.3084,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3961"
+    },
+    {
+     "name": "The Criterion",
+     "id": "1168",
+     "weth": 0.33,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
      "name": "Fountain in heaven",
@@ -65,19 +71,13 @@
      "id": "50",
      "weth": 1.0,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/50"
-    },
-    {
-     "name": "I seek the forgiveness of Allah",
-     "id": "8378",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8378"
     }
    ]
   },
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0565,
+   "topOffer": 0.0552,
    "listed": 253,
    "tied": 18,
    "items": [
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.0625,
+   "topOffer": 0.0619,
    "listed": 403,
    "tied": 3,
    "items": [
