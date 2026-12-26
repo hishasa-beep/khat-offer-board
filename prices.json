@@ -1,34 +1,22 @@
 {
- "updatedAt": "2026-12-26T01:48:12Z",
+ "updatedAt": "2026-12-26T02:37:07Z",
  "rates": {
-  "usdt": 1591.24,
-  "myr": 6613.5
+  "usdt": 1590.12,
+  "myr": 6608.79
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.254,
-   "listed": 24,
-   "tied": 10,
+   "listed": 22,
+   "tied": 8,
    "items": [
-    {
-     "name": "\"Be!\" And it is",
-     "id": "3961",
-     "weth": 0.3299,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3961"
-    },
     {
      "name": "The Criterion",
      "id": "1168",
      "weth": 0.33,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
-    },
-    {
-     "name": "Fountain in heaven",
-     "id": "1129",
-     "weth": 0.3305,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1129"
     },
     {
      "name": "The Provider",
@@ -71,6 +59,18 @@
      "id": "50",
      "weth": 1.0,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/50"
+    },
+    {
+     "name": "I seek the forgiveness of Allah",
+     "id": "8378",
+     "weth": 1.0,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8378"
+    },
+    {
+     "name": "Fountain in heaven",
+     "id": "9229",
+     "weth": 1.0,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9229"
     }
    ]
   },
@@ -78,15 +78,9 @@
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
    "topOffer": 0.0552,
-   "listed": 253,
-   "tied": 18,
+   "listed": 252,
+   "tied": 17,
    "items": [
-    {
-     "name": "The All-Seeing",
-     "id": "5238",
-     "weth": 0.0975,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/5238"
-    },
     {
      "name": "The great success",
      "id": "9357",
@@ -140,6 +134,12 @@
      "id": "11728",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11728"
+    },
+    {
+     "name": "By the morning brightness",
+     "id": "11729",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
     }
    ]
   },
