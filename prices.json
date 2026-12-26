@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T10:58:09Z",
+ "updatedAt": "2026-12-26T11:27:38Z",
  "rates": {
-  "usdt": 1576.46,
-  "myr": 6550.64
+  "usdt": 1574.52,
+  "myr": 6542.69
  },
  "collections": [
   {
@@ -15,7 +15,7 @@
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.33,
+     "weth": 0.31,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
@@ -77,7 +77,7 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.062,
+   "topOffer": 0.0651,
    "listed": 252,
    "tied": 17,
    "items": [
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.069,
+   "topOffer": 0.0701,
    "listed": 403,
    "tied": 3,
    "items": [
