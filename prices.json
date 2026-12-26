@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-26T08:33:50Z",
+ "updatedAt": "2026-12-26T09:27:55Z",
  "rates": {
-  "usdt": 1567.9,
-  "myr": 6515.8
+  "usdt": 1568.44,
+  "myr": 6517.78
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.259,
+   "topOffer": 0.26,
    "listed": 22,
    "tied": 8,
    "items": [
@@ -77,7 +77,7 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0555,
+   "topOffer": 0.0556,
    "listed": 252,
    "tied": 17,
    "items": [
