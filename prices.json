@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T13:37:34Z",
+ "updatedAt": "2026-12-26T14:24:16Z",
  "rates": {
-  "usdt": 1577.75,
-  "myr": 6556.32
+  "usdt": 1577.45,
+  "myr": 6555.12
  },
  "collections": [
   {
@@ -15,7 +15,7 @@
     {
      "name": "The Criterion",
      "id": "1168",
-     "weth": 0.31,
+     "weth": 0.33,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1168"
     },
     {
@@ -77,16 +77,10 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0601,
-   "listed": 252,
-   "tied": 17,
+   "topOffer": 0.0651,
+   "listed": 251,
+   "tied": 16,
    "items": [
-    {
-     "name": "The great success",
-     "id": "9357",
-     "weth": 0.08,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9357"
-    },
     {
      "name": "The Most Merciful",
      "id": "7283",
@@ -140,6 +134,12 @@
      "id": "11729",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
+    },
+    {
+     "name": "The Believers",
+     "id": "11722",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11722"
     }
    ]
   },
