@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27T20:01:56Z",
+ "updatedAt": "2026-12-27T20:59:37Z",
  "rates": {
-  "usdt": 1607.77,
-  "myr": 6682.38
+  "usdt": 1589.26,
+  "myr": 6605.31
  },
  "collections": [
   {
@@ -83,6 +83,12 @@
    "items": [
     {
      "name": "The Most Merciful",
+     "id": "7883",
+     "weth": 0.0975,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7883"
+    },
+    {
+     "name": "The Most Merciful",
      "id": "7283",
      "weth": 0.0976,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
@@ -104,12 +110,6 @@
      "id": "7276",
      "weth": 0.0978,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7276"
-    },
-    {
-     "name": "The Most Merciful",
-     "id": "7883",
-     "weth": 0.098,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7883"
     },
     {
      "name": "The best of creatures",
@@ -147,14 +147,20 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.08,
-   "listed": 403,
-   "tied": 3,
+   "listed": 404,
+   "tied": 4,
    "items": [
     {
      "name": "And speak to people good words",
      "id": "18919",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18919"
+    },
+    {
+     "name": "My Rabb, do not leave me alone",
+     "id": "2529",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/2529"
     },
     {
      "name": "And the remembrance of Allah is greater",
@@ -203,12 +209,6 @@
      "id": "19615",
      "weth": 0.11,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19615"
-    },
-    {
-     "name": "With Allah's Permission",
-     "id": "19400",
-     "weth": 0.11,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19400"
     }
    ]
   }
