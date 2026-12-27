@@ -1,76 +1,76 @@
 {
- "updatedAt": "2026-12-27T22:59:38Z",
+ "updatedAt": "2026-12-27T23:30:30Z",
  "rates": {
-  "usdt": 1584.41,
-  "myr": 6585.18
+  "usdt": 1573.14,
+  "myr": 6539.01
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.287,
-   "listed": 24,
-   "tied": 10,
+   "listed": 34,
+   "tied": 0,
    "items": [
     {
-     "name": "The Magnificent",
-     "id": "1118",
-     "weth": 0.4492,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4493,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
-    },
-    {
-     "name": "Ibrahim",
-     "id": "1171",
-     "weth": 0.4498,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
-    },
-    {
-     "name": "Muhammad",
-     "id": "3572",
-     "weth": 0.45,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3572"
-    },
-    {
-     "name": "Muhammad",
-     "id": "1272",
-     "weth": 0.748,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1272"
-    },
-    {
-     "name": "With the permission of Allah",
-     "id": "37",
-     "weth": 0.75,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/37"
-    },
-    {
      "name": "The Most Merciful",
-     "id": "4411",
-     "weth": 0.77,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4411"
+     "id": "7011",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7011"
     },
     {
-     "name": "Allah is sufficient for me",
-     "id": "91",
-     "weth": 0.79,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/91"
+     "name": "The Most Forgiving",
+     "id": "3014",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3014"
     },
     {
-     "name": "By the morning brightness",
-     "id": "40",
-     "weth": 0.999,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/40"
+     "name": "The All Mighty",
+     "id": "5549",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/5549"
     },
     {
-     "name": "Adam",
-     "id": "50",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/50"
+     "name": "Garden of Bliss",
+     "id": "8884",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8884"
+    },
+    {
+     "name": "The Most Sacred",
+     "id": "9827",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9827"
+    },
+    {
+     "name": "The Supreme Solver",
+     "id": "9820",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9820"
+    },
+    {
+     "name": "The Most Gentle",
+     "id": "9830",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9830"
+    },
+    {
+     "name": "All praise belongs to Allah",
+     "id": "9893",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9893"
+    },
+    {
+     "name": "The Sincerity",
+     "id": "9835",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9835"
+    },
+    {
+     "name": "Soleh",
+     "id": "3098",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/3098"
     }
    ]
   },
@@ -78,9 +78,39 @@
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
    "topOffer": 0.0573,
-   "listed": 251,
-   "tied": 16,
+   "listed": 261,
+   "tied": 1,
    "items": [
+    {
+     "name": "Those brought near",
+     "id": "10884",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/10884"
+    },
+    {
+     "name": "The best of creatures",
+     "id": "10913",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/10913"
+    },
+    {
+     "name": "The righteous",
+     "id": "3875",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3875"
+    },
+    {
+     "name": "With Allah's Permission",
+     "id": "3922",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3922"
+    },
+    {
+     "name": "Some faces will be bright on that Day",
+     "id": "10891",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/10891"
+    },
     {
      "name": "The Most Merciful",
      "id": "7883",
@@ -88,58 +118,28 @@
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7883"
     },
     {
-     "name": "The Most Merciful",
-     "id": "7283",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
+     "name": "Some faces will be bright on that Day",
+     "id": "8870",
+     "weth": 0.0975,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8870"
     },
     {
-     "name": "The Preserver of Safety",
-     "id": "7261",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7261"
+     "name": "The Sustainer",
+     "id": "6594",
+     "weth": 0.0975,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/6594"
     },
     {
-     "name": "The Utterly Just",
-     "id": "7273",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7273"
+     "name": "One community",
+     "id": "9365",
+     "weth": 0.0975,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/9365"
     },
     {
-     "name": "The Responsive One",
-     "id": "7276",
-     "weth": 0.0978,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7276"
-    },
-    {
-     "name": "The best of creatures",
-     "id": "11713",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11713"
-    },
-    {
-     "name": "Those who remember Allah",
-     "id": "11718",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11718"
-    },
-    {
-     "name": "\"Be!\" And it is",
-     "id": "11728",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11728"
-    },
-    {
-     "name": "By the morning brightness",
-     "id": "11729",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
-    },
-    {
-     "name": "The Believers",
-     "id": "11722",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11722"
+     "name": "Believe in your Rabb",
+     "id": "6556",
+     "weth": 0.0975,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/6556"
     }
    ]
   },
@@ -147,9 +147,39 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.08,
-   "listed": 404,
-   "tied": 4,
+   "listed": 414,
+   "tied": 2,
    "items": [
+    {
+     "name": "Allah is sufficient for me",
+     "id": "12950",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12950"
+    },
+    {
+     "name": "The charitable ones",
+     "id": "12937",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12937"
+    },
+    {
+     "name": "Allah is your protector",
+     "id": "12948",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12948"
+    },
+    {
+     "name": "There is no god but Allah",
+     "id": "12968",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12968"
+    },
+    {
+     "name": "The Best Provider",
+     "id": "12959",
+     "weth": 0.09093,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12959"
+    },
     {
      "name": "And speak to people good words",
      "id": "18919",
@@ -163,52 +193,22 @@
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/2529"
     },
     {
-     "name": "And the remembrance of Allah is greater",
-     "id": "12178",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12178"
+     "name": "By the morning brightness",
+     "id": "21570",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21570"
     },
     {
-     "name": "The Light",
-     "id": "15980",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/15980"
+     "name": "Those of understanding",
+     "id": "21564",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21564"
     },
     {
-     "name": "The Light",
-     "id": "19604",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19604"
-    },
-    {
-     "name": "And the remembrance of Allah is greater",
-     "id": "2778",
-     "weth": 0.1035,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/2778"
-    },
-    {
-     "name": "The charitable ones",
-     "id": "19674",
-     "weth": 0.11,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19674"
-    },
-    {
-     "name": "Allah is the one sought for help",
-     "id": "19646",
-     "weth": 0.11,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19646"
-    },
-    {
-     "name": "Do not grieve",
-     "id": "19666",
-     "weth": 0.11,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19666"
-    },
-    {
-     "name": "The Boundless",
-     "id": "19615",
-     "weth": 0.11,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/19615"
+     "name": "Ilyas",
+     "id": "21580",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21580"
     }
    ]
   }
