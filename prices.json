@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-27T06:37:50Z",
+ "updatedAt": "2026-12-27T07:44:52Z",
  "rates": {
-  "usdt": 1579.72,
-  "myr": 6564.81
+  "usdt": 1592.23,
+  "myr": 6616.8
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.291,
-   "listed": 21,
-   "tied": 7,
+   "listed": 23,
+   "tied": 9,
    "items": [
     {
      "name": "The Provider",
@@ -43,6 +43,18 @@
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/37"
     },
     {
+     "name": "The Most Merciful",
+     "id": "4411",
+     "weth": 0.77,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/4411"
+    },
+    {
+     "name": "Allah is sufficient for me",
+     "id": "91",
+     "weth": 0.79,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/91"
+    },
+    {
      "name": "By the morning brightness",
      "id": "40",
      "weth": 0.999,
@@ -59,25 +71,13 @@
      "id": "8378",
      "weth": 1.0,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8378"
-    },
-    {
-     "name": "Fountain in heaven",
-     "id": "9229",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9229"
-    },
-    {
-     "name": "The Light",
-     "id": "217",
-     "weth": 1.0,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/217"
     }
    ]
   },
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0701,
+   "topOffer": 0.0558,
    "listed": 251,
    "tied": 16,
    "items": [
