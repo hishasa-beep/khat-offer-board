@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-28T00:38:16Z",
+ "updatedAt": "2026-12-28T01:57:40Z",
  "rates": {
-  "usdt": 1575.23,
-  "myr": 6548.98
+  "usdt": 1564.13,
+  "myr": 6494.77
  },
  "collections": [
   {
@@ -77,34 +77,10 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.058,
-   "listed": 253,
-   "tied": 18,
+   "topOffer": 0.0581,
+   "listed": 249,
+   "tied": 14,
    "items": [
-    {
-     "name": "Some faces will be bright on that Day",
-     "id": "8870",
-     "weth": 0.0975,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8870"
-    },
-    {
-     "name": "The Sustainer",
-     "id": "6594",
-     "weth": 0.0975,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/6594"
-    },
-    {
-     "name": "The Great Forgiver",
-     "id": "6587",
-     "weth": 0.0975,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/6587"
-    },
-    {
-     "name": "The Most Merciful",
-     "id": "7283",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7283"
-    },
     {
      "name": "The Preserver of Safety",
      "id": "7261",
@@ -140,6 +116,30 @@
      "id": "11728",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11728"
+    },
+    {
+     "name": "By the morning brightness",
+     "id": "11729",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
+    },
+    {
+     "name": "The Believers",
+     "id": "11722",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11722"
+    },
+    {
+     "name": "Good example",
+     "id": "11733",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11733"
+    },
+    {
+     "name": "To the parents be good",
+     "id": "3269",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3269"
     }
    ]
   },
