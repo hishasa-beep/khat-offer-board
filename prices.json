@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-28T04:57:03Z",
+ "updatedAt": "2026-12-28T05:54:39Z",
  "rates": {
-  "usdt": 1556.64,
-  "myr": 6468.0
+  "usdt": 1556.63,
+  "myr": 6467.74
  },
  "collections": [
   {
@@ -13,16 +13,16 @@
    "tied": 3,
    "items": [
     {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.4367,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
+    {
      "name": "The Provider",
      "id": "8108",
      "weth": 0.4368,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4369,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "Ibrahim",
@@ -77,28 +77,10 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.059,
-   "listed": 249,
-   "tied": 14,
+   "topOffer": 0.0591,
+   "listed": 246,
+   "tied": 11,
    "items": [
-    {
-     "name": "The Preserver of Safety",
-     "id": "7261",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7261"
-    },
-    {
-     "name": "The Utterly Just",
-     "id": "7273",
-     "weth": 0.0976,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7273"
-    },
-    {
-     "name": "The Responsive One",
-     "id": "7276",
-     "weth": 0.0978,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7276"
-    },
     {
      "name": "The best of creatures",
      "id": "11713",
@@ -140,6 +122,24 @@
      "id": "3269",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3269"
+    },
+    {
+     "name": "So flee to Allah",
+     "id": "3254",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3254"
+    },
+    {
+     "name": "The Magnificent",
+     "id": "3261",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3261"
+    },
+    {
+     "name": "The Sovereignty",
+     "id": "3268",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3268"
     }
    ]
   },
@@ -147,8 +147,8 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.08,
-   "listed": 411,
-   "tied": 2,
+   "listed": 409,
+   "tied": 0,
    "items": [
     {
      "name": "Allah is sufficient for me",
@@ -161,18 +161,6 @@
      "id": "12937",
      "weth": 0.09093,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12937"
-    },
-    {
-     "name": "Allah is your protector",
-     "id": "12948",
-     "weth": 0.09093,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12948"
-    },
-    {
-     "name": "There is no god but Allah",
-     "id": "12968",
-     "weth": 0.09093,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/12968"
     },
     {
      "name": "The Best Provider",
@@ -209,6 +197,18 @@
      "id": "21580",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21580"
+    },
+    {
+     "name": "The Boundless",
+     "id": "21581",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21581"
+    },
+    {
+     "name": "The Hour",
+     "id": "17011",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/17011"
     }
    ]
   }
