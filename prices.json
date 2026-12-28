@@ -1,17 +1,23 @@
 {
- "updatedAt": "2026-12-28T01:57:40Z",
+ "updatedAt": "2026-12-28T02:47:24Z",
  "rates": {
-  "usdt": 1564.13,
-  "myr": 6494.77
+  "usdt": 1560.69,
+  "myr": 6481.72
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.287,
-   "listed": 34,
-   "tied": 2,
+   "listed": 35,
+   "tied": 3,
    "items": [
+    {
+     "name": "The Provider",
+     "id": "8108",
+     "weth": 0.437,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
+    },
     {
      "name": "Ibrahim",
      "id": "1171",
@@ -65,12 +71,6 @@
      "id": "9830",
      "weth": 0.44,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9830"
-    },
-    {
-     "name": "All praise belongs to Allah",
-     "id": "9893",
-     "weth": 0.44,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9893"
     }
    ]
   },
