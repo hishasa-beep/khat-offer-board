@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-28T15:40:45Z",
+ "updatedAt": "2026-12-28T16:41:03Z",
  "rates": {
-  "usdt": 1544.74,
-  "myr": 6433.52
+  "usdt": 1537.71,
+  "myr": 6404.23
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.4099,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
     {
      "name": "The Provider",
      "id": "8108",
@@ -23,12 +29,6 @@
      "id": "1118",
      "weth": 0.4294,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4295,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "Ibrahim",
