@@ -1,34 +1,34 @@
 {
- "updatedAt": "2026-12-29T07:47:34Z",
+ "updatedAt": "2026-12-29T08:45:17Z",
  "rates": {
-  "usdt": 1559.33,
-  "myr": 6485.4
+  "usdt": 1564.29,
+  "myr": 6503.06
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.261,
+   "topOffer": 0.262,
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "The Provider",
+     "id": "8108",
+     "weth": 0.36,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
+    },
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.3697,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
     {
      "name": "Ibrahim",
      "id": "1171",
      "weth": 0.3698,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.3699,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
-    },
-    {
-     "name": "The Provider",
-     "id": "8108",
-     "weth": 0.37,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
     },
     {
      "name": "The Magnificent",
