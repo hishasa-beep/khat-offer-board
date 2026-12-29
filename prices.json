@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-29T04:40:44Z",
+ "updatedAt": "2026-12-29T06:18:02Z",
  "rates": {
-  "usdt": 1580.92,
-  "myr": 6579.85
+  "usdt": 1573.89,
+  "myr": 6549.65
  },
  "collections": [
   {
@@ -15,20 +15,20 @@
     {
      "name": "Ilyas",
      "id": "6458",
-     "weth": 0.3889,
+     "weth": 0.3699,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
+    {
+     "name": "The Provider",
+     "id": "8108",
+     "weth": 0.37,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
     },
     {
      "name": "Ibrahim",
      "id": "1171",
      "weth": 0.389,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
-    },
-    {
-     "name": "The Provider",
-     "id": "8108",
-     "weth": 0.39,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
     },
     {
      "name": "The Magnificent",
