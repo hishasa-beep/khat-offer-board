@@ -1,17 +1,23 @@
 {
- "updatedAt": "2026-12-28T23:06:50Z",
+ "updatedAt": "2026-12-29T00:02:04Z",
  "rates": {
-  "usdt": 1558.71,
-  "myr": 6491.65
+  "usdt": 1575.05,
+  "myr": 6559.71
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.258,
+   "topOffer": 0.259,
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "Ibrahim",
+     "id": "1171",
+     "weth": 0.389,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
+    },
     {
      "name": "The Provider",
      "id": "8108",
@@ -29,12 +35,6 @@
      "id": "6458",
      "weth": 0.4094,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
-    },
-    {
-     "name": "Ibrahim",
-     "id": "1171",
-     "weth": 0.4389,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
     },
     {
      "name": "The Most Merciful",
