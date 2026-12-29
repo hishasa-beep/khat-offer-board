@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-29T02:29:08Z",
+ "updatedAt": "2026-12-29T04:40:44Z",
  "rates": {
-  "usdt": 1570.36,
-  "myr": 6540.18
+  "usdt": 1580.92,
+  "myr": 6579.85
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.3889,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
     {
      "name": "Ibrahim",
      "id": "1171",
@@ -29,12 +35,6 @@
      "id": "1118",
      "weth": 0.4093,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4295,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
@@ -77,7 +77,7 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0702,
+   "topOffer": 0.0703,
    "listed": 249,
    "tied": 14,
    "items": [
