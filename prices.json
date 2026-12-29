@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-29T13:52:30Z",
+ "updatedAt": "2026-12-29T14:40:55Z",
  "rates": {
-  "usdt": 1546.22,
-  "myr": 6429.36
+  "usdt": 1551.32,
+  "myr": 6450.45
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.273,
+   "topOffer": 0.275,
    "listed": 32,
-   "tied": 4,
+   "tied": 3,
    "items": [
     {
      "name": "The Provider",
@@ -29,12 +29,6 @@
      "id": "1118",
      "weth": 0.4093,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4295,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
@@ -71,6 +65,12 @@
      "id": "9820",
      "weth": 0.44,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9820"
+    },
+    {
+     "name": "The Most Gentle",
+     "id": "9830",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9830"
     }
    ]
   },
