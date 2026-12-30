@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-30T07:57:50Z",
+ "updatedAt": "2026-12-30T08:50:08Z",
  "rates": {
-  "usdt": 1573.08,
-  "myr": 6546.05
+  "usdt": 1576.85,
+  "myr": 6563.57
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.278,
+   "topOffer": 0.279,
    "listed": 32,
    "tied": 4,
    "items": [
