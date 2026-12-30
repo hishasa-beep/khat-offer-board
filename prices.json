@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30T13:50:22Z",
+ "updatedAt": "2026-12-30T14:43:54Z",
  "rates": {
-  "usdt": 1577.19,
-  "myr": 6573.46
+  "usdt": 1579.6,
+  "myr": 6584.71
  },
  "collections": [
   {
@@ -77,10 +77,22 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0558,
-   "listed": 253,
-   "tied": 18,
+   "topOffer": 0.07,
+   "listed": 255,
+   "tied": 20,
    "items": [
+    {
+     "name": "Those of understanding",
+     "id": "8793",
+     "weth": 0.08999,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8793"
+    },
+    {
+     "name": "Glory be to Allah",
+     "id": "8792",
+     "weth": 0.08999,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8792"
+    },
     {
      "name": "You alone we worship",
      "id": "8799",
@@ -128,18 +140,6 @@
      "id": "11729",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
-    },
-    {
-     "name": "The Believers",
-     "id": "11722",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11722"
-    },
-    {
-     "name": "Good example",
-     "id": "11733",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11733"
     }
    ]
   },
