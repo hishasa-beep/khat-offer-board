@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30T14:43:54Z",
+ "updatedAt": "2026-12-30T15:39:45Z",
  "rates": {
-  "usdt": 1579.6,
-  "myr": 6584.71
+  "usdt": 1571.98,
+  "myr": 6551.88
  },
  "collections": [
   {
@@ -82,6 +82,30 @@
    "tied": 20,
    "items": [
     {
+     "name": "You alone we worship",
+     "id": "8799",
+     "weth": 0.0899,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
+    },
+    {
+     "name": "The All-Hearing",
+     "id": "8791",
+     "weth": 0.0899,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
+    },
+    {
+     "name": "Harun",
+     "id": "8795",
+     "weth": 0.0899,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
+    },
+    {
+     "name": "Establish prayer",
+     "id": "8794",
+     "weth": 0.0899,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
+    },
+    {
      "name": "Those of understanding",
      "id": "8793",
      "weth": 0.08999,
@@ -92,30 +116,6 @@
      "id": "8792",
      "weth": 0.08999,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8792"
-    },
-    {
-     "name": "You alone we worship",
-     "id": "8799",
-     "weth": 0.09,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
-    },
-    {
-     "name": "The All-Hearing",
-     "id": "8791",
-     "weth": 0.09,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
-    },
-    {
-     "name": "Harun",
-     "id": "8795",
-     "weth": 0.09,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
-    },
-    {
-     "name": "Establish prayer",
-     "id": "8794",
-     "weth": 0.09,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
     },
     {
      "name": "The best of creatures",
