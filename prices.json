@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-12-30T05:44:19Z",
+ "updatedAt": "2026-12-30T06:50:45Z",
  "rates": {
-  "usdt": 1572.02,
-  "myr": 6529.71
+  "usdt": 1571.76,
+  "myr": 6529.15
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.275,
+   "topOffer": 0.277,
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.3598,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
     {
      "name": "The Provider",
      "id": "8108",
      "weth": 0.3599,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8108"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.3695,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "Ibrahim",
@@ -77,7 +77,7 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.075,
+   "topOffer": 0.0752,
    "listed": 249,
    "tied": 14,
    "items": [
