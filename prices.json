@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-30T12:39:58Z",
+ "updatedAt": "2026-12-30T13:50:22Z",
  "rates": {
-  "usdt": 1576.54,
-  "myr": 6570.59
+  "usdt": 1577.19,
+  "myr": 6573.46
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.279,
+   "topOffer": 0.281,
    "listed": 32,
    "tied": 4,
    "items": [
@@ -78,9 +78,33 @@
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
    "topOffer": 0.0558,
-   "listed": 249,
-   "tied": 14,
+   "listed": 253,
+   "tied": 18,
    "items": [
+    {
+     "name": "You alone we worship",
+     "id": "8799",
+     "weth": 0.09,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
+    },
+    {
+     "name": "The All-Hearing",
+     "id": "8791",
+     "weth": 0.09,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
+    },
+    {
+     "name": "Harun",
+     "id": "8795",
+     "weth": 0.09,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
+    },
+    {
+     "name": "Establish prayer",
+     "id": "8794",
+     "weth": 0.09,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
+    },
     {
      "name": "The best of creatures",
      "id": "11713",
@@ -116,30 +140,6 @@
      "id": "11733",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11733"
-    },
-    {
-     "name": "To the parents be good",
-     "id": "3269",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3269"
-    },
-    {
-     "name": "So flee to Allah",
-     "id": "3254",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3254"
-    },
-    {
-     "name": "The Magnificent",
-     "id": "3261",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3261"
-    },
-    {
-     "name": "The Sovereignty",
-     "id": "3268",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/3268"
     }
    ]
   },
