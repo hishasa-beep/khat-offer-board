@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-31T22:01:20Z",
+ "updatedAt": "2026-12-31T23:01:48Z",
  "rates": {
-  "usdt": 1596.18,
-  "myr": 6662.51
+  "usdt": 1606.82,
+  "myr": 6706.62
  },
  "collections": [
   {
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.08,
+   "topOffer": 0.0619,
    "listed": 409,
    "tied": 0,
    "items": [
