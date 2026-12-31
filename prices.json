@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-31T17:14:15Z",
+ "updatedAt": "2026-12-31T18:04:34Z",
  "rates": {
-  "usdt": 1583.24,
-  "myr": 6609.41
+  "usdt": 1582.24,
+  "myr": 6605.5
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 32,
    "tied": 4,
    "items": [
+    {
+     "name": "Ibrahim",
+     "id": "1171",
+     "weth": 0.3988,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
+    },
     {
      "name": "Ilyas",
      "id": "6458",
@@ -29,12 +35,6 @@
      "id": "1118",
      "weth": 0.4088,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Ibrahim",
-     "id": "1171",
-     "weth": 0.4092,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
     },
     {
      "name": "The Most Merciful",
