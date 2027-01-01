@@ -1,17 +1,23 @@
 {
- "updatedAt": "2026-12-31T23:57:50Z",
+ "updatedAt": "2027-01-01T00:49:54Z",
  "rates": {
-  "usdt": 1599.09,
-  "myr": 6674.75
+  "usdt": 1597.45,
+  "myr": 6668.34
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.285,
-   "listed": 32,
-   "tied": 4,
+   "listed": 33,
+   "tied": 5,
    "items": [
+    {
+     "name": "Garden of Eternity",
+     "id": "7323",
+     "weth": 0.39,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
+    },
     {
      "name": "Ilyas",
      "id": "6458",
@@ -65,12 +71,6 @@
      "id": "9827",
      "weth": 0.44,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9827"
-    },
-    {
-     "name": "The Supreme Solver",
-     "id": "9820",
-     "weth": 0.44,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9820"
     }
    ]
   },
