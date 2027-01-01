@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T14:20:47Z",
+ "updatedAt": "2027-01-01T15:15:55Z",
  "rates": {
-  "usdt": 1617.28,
-  "myr": 6751.43
+  "usdt": 1613.93,
+  "myr": 6737.59
  },
  "collections": [
   {
@@ -77,7 +77,7 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.0566,
+   "topOffer": 0.0567,
    "listed": 256,
    "tied": 20,
    "items": [
