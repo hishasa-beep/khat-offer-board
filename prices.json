@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T11:11:22Z",
+ "updatedAt": "2027-01-01T12:03:32Z",
  "rates": {
-  "usdt": 1619.1,
-  "myr": 6758.96
+  "usdt": 1614.96,
+  "myr": 6741.68
  },
  "collections": [
   {
@@ -15,13 +15,13 @@
     {
      "name": "Garden of Eternity",
      "id": "7323",
-     "weth": 0.386,
+     "weth": 0.354,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
     },
     {
      "name": "Ilyas",
      "id": "6458",
-     "weth": 0.3869,
+     "weth": 0.355,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
