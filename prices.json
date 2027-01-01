@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T02:47:06Z",
+ "updatedAt": "2027-01-01T03:47:28Z",
  "rates": {
-  "usdt": 1593.06,
-  "myr": 6650.32
+  "usdt": 1592.95,
+  "myr": 6649.65
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 33,
    "tied": 5,
    "items": [
+    {
+     "name": "The Magnificent",
+     "id": "1118",
+     "weth": 0.3899,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
+    },
     {
      "name": "Garden of Eternity",
      "id": "7323",
@@ -35,12 +41,6 @@
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
-    },
-    {
-     "name": "The Magnificent",
-     "id": "1118",
-     "weth": 0.4088,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
     },
     {
      "name": "The Most Merciful",
