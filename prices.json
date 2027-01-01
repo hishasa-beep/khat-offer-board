@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T05:49:30Z",
+ "updatedAt": "2027-01-01T06:54:38Z",
  "rates": {
-  "usdt": 1593.46,
-  "myr": 6651.55
+  "usdt": 1604.03,
+  "myr": 6695.66
  },
  "collections": [
   {
@@ -15,7 +15,7 @@
     {
      "name": "Ilyas",
      "id": "6458",
-     "weth": 0.36,
+     "weth": 0.355,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
