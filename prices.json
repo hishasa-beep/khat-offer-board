@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T03:47:28Z",
+ "updatedAt": "2027-01-01T04:50:41Z",
  "rates": {
-  "usdt": 1592.95,
-  "myr": 6649.65
+  "usdt": 1589.68,
+  "myr": 6635.73
  },
  "collections": [
   {
@@ -77,10 +77,16 @@
   {
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
-   "topOffer": 0.07,
-   "listed": 256,
-   "tied": 20,
+   "topOffer": 0.0566,
+   "listed": 257,
+   "tied": 21,
    "items": [
+    {
+     "name": "Sulaiman",
+     "id": "7424",
+     "weth": 0.078,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7424"
+    },
     {
      "name": "Those of understanding",
      "id": "8793",
@@ -134,12 +140,6 @@
      "id": "11728",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11728"
-    },
-    {
-     "name": "By the morning brightness",
-     "id": "11729",
-     "weth": 0.1,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
     }
    ]
   },
@@ -147,9 +147,21 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.0619,
-   "listed": 409,
-   "tied": 0,
+   "listed": 411,
+   "tied": 2,
    "items": [
+    {
+     "name": "The patient ones",
+     "id": "18024",
+     "weth": 0.085,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18024"
+    },
+    {
+     "name": "The All-Seeing",
+     "id": "18007",
+     "weth": 0.085,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18007"
+    },
     {
      "name": "Allah is sufficient for me",
      "id": "12950",
@@ -197,18 +209,6 @@
      "id": "21580",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21580"
-    },
-    {
-     "name": "The Boundless",
-     "id": "21581",
-     "weth": 0.098,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21581"
-    },
-    {
-     "name": "The Hour",
-     "id": "17011",
-     "weth": 0.098,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/17011"
     }
    ]
   }
