@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T09:16:45Z",
+ "updatedAt": "2027-01-01T10:15:44Z",
  "rates": {
-  "usdt": 1605.95,
-  "myr": 6703.61
+  "usdt": 1613.95,
+  "myr": 6737.22
  },
  "collections": [
   {
@@ -13,22 +13,16 @@
    "tied": 5,
    "items": [
     {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.3888,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+     "name": "Garden of Eternity",
+     "id": "7323",
+     "weth": 0.388,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
     },
     {
      "name": "The Magnificent",
      "id": "1118",
      "weth": 0.3899,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
-    {
-     "name": "Garden of Eternity",
-     "id": "7323",
-     "weth": 0.39,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
     },
     {
      "name": "Ibrahim",
@@ -41,6 +35,12 @@
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
+    },
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.4399,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
@@ -88,6 +88,30 @@
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7424"
     },
     {
+     "name": "You alone we worship",
+     "id": "8799",
+     "weth": 0.08998,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
+    },
+    {
+     "name": "The All-Hearing",
+     "id": "8791",
+     "weth": 0.08998,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
+    },
+    {
+     "name": "Harun",
+     "id": "8795",
+     "weth": 0.08998,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
+    },
+    {
+     "name": "Establish prayer",
+     "id": "8794",
+     "weth": 0.08998,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
+    },
+    {
      "name": "Those of understanding",
      "id": "8793",
      "weth": 0.08999,
@@ -98,30 +122,6 @@
      "id": "8792",
      "weth": 0.08999,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8792"
-    },
-    {
-     "name": "You alone we worship",
-     "id": "8799",
-     "weth": 0.09999,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
-    },
-    {
-     "name": "The All-Hearing",
-     "id": "8791",
-     "weth": 0.09999,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
-    },
-    {
-     "name": "Harun",
-     "id": "8795",
-     "weth": 0.09999,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
-    },
-    {
-     "name": "Establish prayer",
-     "id": "8794",
-     "weth": 0.09999,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
     },
     {
      "name": "The best of creatures",
