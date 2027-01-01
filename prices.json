@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T10:15:44Z",
+ "updatedAt": "2027-01-01T11:11:22Z",
  "rates": {
-  "usdt": 1613.95,
-  "myr": 6737.22
+  "usdt": 1619.1,
+  "myr": 6758.96
  },
  "collections": [
   {
@@ -15,13 +15,19 @@
     {
      "name": "Garden of Eternity",
      "id": "7323",
-     "weth": 0.388,
+     "weth": 0.386,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
+    },
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.3869,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Magnificent",
      "id": "1118",
-     "weth": 0.3899,
+     "weth": 0.3879,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
     },
     {
@@ -35,12 +41,6 @@
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4399,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
@@ -78,15 +78,9 @@
    "name": "Crystalkhat",
    "url": "https://opensea.io/collection/crystalkhat",
    "topOffer": 0.07,
-   "listed": 257,
-   "tied": 21,
+   "listed": 256,
+   "tied": 20,
    "items": [
-    {
-     "name": "Sulaiman",
-     "id": "7424",
-     "weth": 0.078,
-     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/7424"
-    },
     {
      "name": "You alone we worship",
      "id": "8799",
@@ -140,6 +134,12 @@
      "id": "11728",
      "weth": 0.1,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11728"
+    },
+    {
+     "name": "By the morning brightness",
+     "id": "11729",
+     "weth": 0.1,
+     "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/11729"
     }
    ]
   },
@@ -147,21 +147,9 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.0619,
-   "listed": 411,
-   "tied": 2,
+   "listed": 409,
+   "tied": 0,
    "items": [
-    {
-     "name": "The patient ones",
-     "id": "18024",
-     "weth": 0.085,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18024"
-    },
-    {
-     "name": "The All-Seeing",
-     "id": "18007",
-     "weth": 0.085,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18007"
-    },
     {
      "name": "Allah is sufficient for me",
      "id": "12950",
@@ -209,6 +197,18 @@
      "id": "21580",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21580"
+    },
+    {
+     "name": "The Boundless",
+     "id": "21581",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21581"
+    },
+    {
+     "name": "The Hour",
+     "id": "17011",
+     "weth": 0.098,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/17011"
     }
    ]
   }
