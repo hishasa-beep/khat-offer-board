@@ -1,17 +1,23 @@
 {
- "updatedAt": "2027-01-02T09:28:28Z",
+ "updatedAt": "2027-01-02T10:07:01Z",
  "rates": {
-  "usdt": 1524.36,
-  "myr": 6364.25
+  "usdt": 1522.12,
+  "myr": 6355.06
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.286,
+   "topOffer": 0.287,
    "listed": 31,
    "tied": 3,
    "items": [
+    {
+     "name": "Garden of Eternity",
+     "id": "7323",
+     "weth": 0.347,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
+    },
     {
      "name": "The Magnificent",
      "id": "1118",
@@ -23,12 +29,6 @@
      "id": "1171",
      "weth": 0.353,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
-    },
-    {
-     "name": "Garden of Eternity",
-     "id": "7323",
-     "weth": 0.39,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
     },
     {
      "name": "The Sovereignty",
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.0652,
+   "topOffer": 0.0653,
    "listed": 410,
    "tied": 1,
    "items": [
