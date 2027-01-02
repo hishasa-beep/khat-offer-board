@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-02T02:37:59Z",
+ "updatedAt": "2027-01-02T03:38:07Z",
  "rates": {
-  "usdt": 1547.29,
-  "myr": 6459.7
+  "usdt": 1545.5,
+  "myr": 6452.13
  },
  "collections": [
   {
@@ -147,9 +147,15 @@
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
    "topOffer": 0.065,
-   "listed": 409,
-   "tied": 0,
+   "listed": 410,
+   "tied": 1,
    "items": [
+    {
+     "name": "Those brought near",
+     "id": "18001",
+     "weth": 0.08,
+     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/18001"
+    },
     {
      "name": "Allah is sufficient for me",
      "id": "12950",
@@ -203,12 +209,6 @@
      "id": "21581",
      "weth": 0.098,
      "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/21581"
-    },
-    {
-     "name": "The Hour",
-     "id": "17011",
-     "weth": 0.098,
-     "url": "https://opensea.io/item/polygon/0x25e6ca4f31c9bc870e7f12c841a0f28e71d7306f/17011"
     }
    ]
   }
