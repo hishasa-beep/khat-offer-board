@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-02T05:33:34Z",
+ "updatedAt": "2027-01-02T06:36:44Z",
  "rates": {
-  "usdt": 1521.4,
-  "myr": 6351.7
+  "usdt": 1527.36,
+  "myr": 6376.84
  },
  "collections": [
   {
@@ -19,28 +19,28 @@
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
     },
     {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.348,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
-    },
-    {
-     "name": "Garden of Eternity",
-     "id": "7323",
-     "weth": 0.349,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
-    },
-    {
      "name": "Ibrahim",
      "id": "1171",
      "weth": 0.353,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
     },
     {
+     "name": "Garden of Eternity",
+     "id": "7323",
+     "weth": 0.39,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
+    },
+    {
      "name": "The Sovereignty",
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
+    },
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.4399,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
