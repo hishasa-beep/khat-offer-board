@@ -1,29 +1,17 @@
 {
- "updatedAt": "2027-01-02T10:07:01Z",
+ "updatedAt": "2027-01-02T10:59:15Z",
  "rates": {
-  "usdt": 1522.12,
-  "myr": 6355.06
+  "usdt": 1525.39,
+  "myr": 6368.95
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
-   "topOffer": 0.287,
+   "topOffer": 0.289,
    "listed": 31,
    "tied": 3,
    "items": [
-    {
-     "name": "Garden of Eternity",
-     "id": "7323",
-     "weth": 0.347,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
-    },
-    {
-     "name": "The Magnificent",
-     "id": "1118",
-     "weth": 0.3479,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
-    },
     {
      "name": "Ibrahim",
      "id": "1171",
@@ -31,10 +19,22 @@
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1171"
     },
     {
+     "name": "Garden of Eternity",
+     "id": "7323",
+     "weth": 0.39,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/7323"
+    },
+    {
      "name": "The Sovereignty",
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
+    },
+    {
+     "name": "The Magnificent",
+     "id": "1118",
+     "weth": 0.43,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/1118"
     },
     {
      "name": "The Most Merciful",
@@ -84,25 +84,25 @@
     {
      "name": "You alone we worship",
      "id": "8799",
-     "weth": 0.08998,
+     "weth": 0.085,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8799"
     },
     {
      "name": "The All-Hearing",
      "id": "8791",
-     "weth": 0.08998,
+     "weth": 0.085,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8791"
     },
     {
      "name": "Harun",
      "id": "8795",
-     "weth": 0.08998,
+     "weth": 0.085,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8795"
     },
     {
      "name": "Establish prayer",
      "id": "8794",
-     "weth": 0.08998,
+     "weth": 0.085,
      "url": "https://opensea.io/item/polygon/0xe7488590221c696ed6c7596e9feb8afa5ad31c37/8794"
     },
     {
@@ -146,7 +146,7 @@
   {
    "name": "Neokhat",
    "url": "https://opensea.io/collection/neokhat",
-   "topOffer": 0.0653,
+   "topOffer": 0.0655,
    "listed": 410,
    "tied": 1,
    "items": [
