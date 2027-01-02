@@ -1,16 +1,16 @@
 {
- "updatedAt": "2027-01-02T07:44:48Z",
+ "updatedAt": "2027-01-02T08:34:43Z",
  "rates": {
-  "usdt": 1523.62,
-  "myr": 6361.11
+  "usdt": 1522.29,
+  "myr": 6355.62
  },
  "collections": [
   {
    "name": "Cryptokhat",
    "url": "https://opensea.io/collection/cryptokhat",
    "topOffer": 0.285,
-   "listed": 33,
-   "tied": 5,
+   "listed": 31,
+   "tied": 3,
    "items": [
     {
      "name": "The Magnificent",
@@ -35,12 +35,6 @@
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4399,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
@@ -71,6 +65,12 @@
      "id": "9827",
      "weth": 0.44,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9827"
+    },
+    {
+     "name": "The Supreme Solver",
+     "id": "9820",
+     "weth": 0.44,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/9820"
     }
    ]
   },
