@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-02T03:38:07Z",
+ "updatedAt": "2027-01-02T04:38:02Z",
  "rates": {
-  "usdt": 1545.5,
-  "myr": 6452.13
+  "usdt": 1539.18,
+  "myr": 6426.01
  },
  "collections": [
   {
@@ -12,6 +12,12 @@
    "listed": 33,
    "tied": 5,
    "items": [
+    {
+     "name": "Ilyas",
+     "id": "6458",
+     "weth": 0.348,
+     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
+    },
     {
      "name": "Garden of Eternity",
      "id": "7323",
@@ -35,12 +41,6 @@
      "id": "8151",
      "weth": 0.399,
      "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/8151"
-    },
-    {
-     "name": "Ilyas",
-     "id": "6458",
-     "weth": 0.4399,
-     "url": "https://opensea.io/item/polygon/0x098e1bc661398ed6858626ba5750e56ce03f9072/6458"
     },
     {
      "name": "The Most Merciful",
